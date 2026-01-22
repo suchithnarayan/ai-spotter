@@ -157,3 +157,4 @@ repos.txt
 *.csv
 *.json
 report*.txt
+.env
